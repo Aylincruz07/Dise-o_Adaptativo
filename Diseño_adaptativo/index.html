@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diseño Adaptativo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Diseño Adaptativo: Tipografía e Imágenes Responsivas</h1>
+  </header>
+ 
+  <main>
+    <p class="intro">
+      En esta página mostraremos cómo se usan las unidades relativas,
+      tipografías responsivas e imágenes adaptativas para mejorar la
+      experiencia en diferentes dispositivos (computadora, tableta y celular).
+    </p>
+ 
+    <!-- Sección de Unidades -->
+    <div class="unidades">
+      <h2>Ejemplo con rem</h2>
+      <p class="texto1">Es una unidad de medida relativa al elemento raiz (root) es muy similar a la rem,
+        sin embargo depende del tamaño que le asignemos a el estilo en la lase html
+        si en el html asigno un font-zise de2opx, 1rem seria 2opx, 2rem serian 40px,
+        esta unidad no depende del contenedor padre solo del contenedor raiz (root).</p>
+
+      <h3>Ejemplo con em</h3>
+      <p class="texto2">La unidad es una unidad relativa al contenedor padre
+            si al contenedor le definimos un font-zise de 20px, lem valdria 20px, 2em valdria 40px.</p>
+
+      <div class="bloque-vh">
+        <h2>Este bloque usa vh</h2>
+        <p class="texto3">Es una unidad relativa al alto de mi pantalla, esto va a depender totalmente del
+         dispositivo que este utilizando, es una unidad que no depende de ningun contenido ni
+         del archivo raiz depende totalmente de los pixeles de la pantalla.</p>
+      </div>
+    </div>
+ 
+    <!-- Tipografía personalizada -->
+    <section class="genty-demo">
+      <h2>Tipografía: Genty-Demo (Dafont)</h2>
+      <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas quis voluptate
+        magnam praesentium. Odit repellat harum quisquam asperiores facere fugiat dolorem aspernatur,
+        amet corporis minima tenetur eius eos, totam necessitatibus.</p>
+    </section>
+ 
+    <section class="vogue">
+      <h2>Tipografía: Vogue (Dafont)</h2>
+      <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas quis voluptate
+        magnam praesentium. Odit repellat harum quisquam asperiores facere fugiat dolorem aspernatur,
+        amet corporis minima tenetur eius eos, totam necessitatibus.</p>
+    </section>
+ 
+    <section class="romantic">
+      <h2>Tipografía: Romantic (Dafont) con tamaño responsivo</h2>
+      <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas quis voluptate
+        magnam praesentium. Odit repellat harum quisquam asperiores facere fugiat dolorem aspernatur,
+        amet corporis minima tenetur eius eos, totam necessitatibus.</p>
+    </section>
+ 
+    <!-- Imágenes responsivas -->
+    <div class="imagenes">
+      <h2>Ejemplo con srcset y sizes</h2>
+      <img
+        src="recursos/1200x1200w.png"
+        srcset="
+          recursos/400x400w.png 400w,
+          recursos/800x800w.png 800w,
+          recursos/1200x1200w.png 1200w
+        "
+        sizes="(max-width: 600px) 400px,
+               (max-width: 1000px) 800px,
+               1200px"
+        alt="Imagen adaptable con srcset"
+      >
+ 
+      <h2>Ejemplo con picture y source</h2>
+      <picture>
+        <source media="(max-width: 600px)" srcset="recursos/400x400.png">
+        <source media="(min-width: 601px)" srcset="recursos/1200x1200.png">
+        <img src="recursos/800x800.png" alt="Imagen adaptable con picture">
+      </picture>
+    </div>
+  </main>
+</body>
+</html>
